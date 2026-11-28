@@ -1,5 +1,19 @@
 [
   {
+    "nome": "Dá Medo Quando Faz Bem",
+    "categoria": "sertanejo",
+    "audioUrl": "https://raw.githubusercontent.com/jefinho2109/Alma-Sonora-Music/main/musicas/sertanejo/da-medo-quando-faz-bem.mp3",
+    "dataPublicacao": "2026-11-28T12:49:11.760Z",
+    "novo": true
+  },
+  {
+    "nome": "Meu Lugar É no Seu Abraço - usesuno.com (1)",
+    "categoria": "romantica",
+    "audioUrl": "https://raw.githubusercontent.com/jefinho2109/Alma-Sonora-Music/main/musicas/romantica/meu-lugar-e-no-seu-abraco-usesuno-com-1.mp3",
+    "dataPublicacao": "2026-11-28T12:49:11.760Z",
+    "novo": true
+  },
+  {
     "nome": "Você É Meu Sonho Acordado - usesuno.com",
     "categoria": "sertanejo",
     "audioUrl": "https://raw.githubusercontent.com/jefinho2109/Alma-Sonora-Music/main/musicas/sertanejo/voce-e-meu-sonho-acordado-usesuno-com.mp3",
