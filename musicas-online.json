@@ -1,5 +1,12 @@
 [
   {
+    "nome": "A Vida Não Tem Rascunho",
+    "categoria": "mpb",
+    "audioUrl": "https://raw.githubusercontent.com/jefinho2109/Alma-Sonora-Music/main/musicas/mpb/a-vida-nao-tem-rascunho.mp3",
+    "dataPublicacao": "2026-11-28T16:54:22.768Z",
+    "novo": true
+  },
+  {
     "nome": "DEUS, ESCUTA O MEU CLAMOR - usesuno.com",
     "categoria": "gospel",
     "audioUrl": "https://raw.githubusercontent.com/jefinho2109/Alma-Sonora-Music/main/musicas/gospel/deus-escuta-o-meu-clamor-usesuno-com.mp3",
